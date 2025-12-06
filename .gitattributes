@@ -1,0 +1,16 @@
+* text eol=crlf
+*.sh text eol=lf
+
+# binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.fbx binary
+*.unity binary
+*.prefab binary
+*.asset binary
+*.mat binary
+*.anim binary
+*.controller binary
+*.ttf binary
